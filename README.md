@@ -10,16 +10,18 @@ genes and compare the predictions to the mutant cells in our data.
 
 - **CellOracle:** Infers candidate regulatory connections from gene
   expression data using a Xenopus tropicalis promoter-based reference
-  network.
+  network. Link to Workflow:https://morris-lab.github.io/CellOracle.documentation/notebooks/04_Network_analysis/Network_analysis_with_Paul_etal_2015_data.html
 
 - **pySCENIC:** Uses gene expression and motif information to identify
   candidate regulons and predict their activity. It uses human orthologs
   and human motif data, so the predicted relationships may not be the same
-  in Xenopus frogs.
+  in Xenopus frogs. Link to workflow:https://pyscenic.readthedocs.io/en/stable/tutorial.html
+
 
 - **BobaT:** Fits regulatory rules using candidate networks and gene
   expression data. It uses a Boolean framework and human orthologs and
   network information, so its predictions may not be the same in Xenopus.
+	LINK to Workflow:https://smgroves.github.io/BoBa-T/tutorials.html
 
 - **Large language models:** ChatGPT and Gemini were also used to generate
   predicted gene connections for comparison with a literature-based
