@@ -1,0 +1,144 @@
+source,target,Found in,ground truth: type,chat: type
+creb1,mitf,ground truth,Positive,
+crx,nrl,ground truth + chat,Positive,positive
+crx,otx2,ground truth + chat,Positive,positive
+foxd3,mitf,ground truth,Negative,
+foxn4,ptf1a,ground truth + chat,Positive,positive
+hes1,otx2,ground truth + chat,Negative,negative
+lhx2,pax6,ground truth + chat,Positive,positive
+lhx2,rax,ground truth + chat,Positive,positive
+lhx2,vsx2,ground truth + chat,Positive,positive
+meis1,pax6,ground truth + chat,Positive,positive
+meis2,pax6,ground truth + chat,Positive,positive
+myb,pax6,ground truth + chat,Positive,positive
+neurog2,atoh7,ground truth,Positive,
+nrl,mef2c,ground truth + chat,Positive,positive
+nrl,rorb,ground truth + chat,Positive,positive
+onecut1,thrb,ground truth + chat,Positive,positive
+otx2,crx,ground truth + chat,Positive,positive
+otx2,nrl,ground truth + chat,Positive,positive
+otx2,otx2,ground truth + chat,Positive,positive
+otx2,rax,ground truth + chat,Positive,positive
+otx2,thrb,ground truth + chat,Positive,positive
+pax2,pax6,ground truth + chat,Negative,negative
+pax6,atoh7,ground truth,Positive,
+pax6,crx,ground truth,Negative,
+pax6,dmrta1,ground truth,Positive,
+pax6,emx2,ground truth,Negative,
+pax6,mitf,ground truth + chat,Positive,positive
+pax6,neurog2,ground truth + chat,Positive,positive
+pax6,pax2,ground truth + chat,Negative,negative
+pax6,pax6,ground truth + chat,Positive,positive
+pax6,prox1,ground truth,Positive,
+pax6,six3,ground truth + chat,Positive,positive
+pax6,sox2,ground truth + chat,Positive,positive
+pax6,sox4,ground truth,Positive,
+pax6,zeb2,ground truth,Positive,
+pou2f1,pax6,ground truth + chat,Positive,positive
+rax,otx2,ground truth + chat,Positive,positive
+rax,rax,ground truth + chat,Positive,positive
+rorb,nrl,ground truth + chat,Positive,positive
+rorb,ptf1a,ground truth + chat,Positive,positive
+six3,pax6,ground truth + chat,Positive,positive
+sox2,otx2,ground truth + chat,Positive,positive
+sox2,pax6,ground truth + chat,Positive,positive
+sox2,rax,ground truth + chat,Positive,positive
+vax1,pax6,ground truth + chat,Negative,negative
+vsx2,mitf,ground truth + chat,Negative,negative
+zeb1,myb,ground truth,Negative,
+zeb2,pax6,ground truth,Positive,
+zeb2,ptf1a,ground truth,Positive,
+zeb2,zeb2,ground truth,Positive,
+lhx2,gas1,ground truth,Positive,
+lhx2,robo1,ground truth,Negative,
+myb,bcl2,ground truth,Positive,
+pax6,asl1,ground truth,Positive,
+pax6,ccnd1,ground truth,Negative,
+pax6,cdh2,ground truth,Positive,
+pax6,cdk4,ground truth,Positive,
+pax6,dkk1,ground truth,Positive,
+pax6,ins2,ground truth,Positive,
+pax6,lix1,ground truth,Positive,
+pax6,mab21l1,ground truth,Positive,
+pax6,tgfb2,ground truth,Positive,
+sox2,asl1,ground truth,Positive,
+sox2,shh,ground truth,Positive,
+sp8,ccnd1,ground truth,Positive,
+zeb1,pak3,ground truth,Negative,
+zeb2,bmp7.1,ground truth,Negative,
+zeb2,sema3f,ground truth,Negative,
+dkk1,lrp6,ground truth,Binding / inhibition,
+dkk1,wnt/β-catenin signaling,ground truth,Negative,
+wnt3a,fzd5,ground truth,Binding,
+fzd5,wnt/β-catenin signaling,ground truth,Positive,
+bmp7.1,dkk1,ground truth,Positive,
+bmp signaling,pax6,ground truth,Positive,
+pax6,fst,ground truth,Positive,
+fst,tgfβ/activin signaling,ground truth,Negative,
+tgfβ signaling,pax6,ground truth,Negative,
+tgfβ/activin signaling,wnt2b,ground truth,Positive,
+tgfβ/activin signaling,mitf,ground truth,Positive,
+sox5,wnt/β-catenin signaling,ground truth,Negative,
+wnt/β-catenin signaling,ccnd1,ground truth,Positive,
+wnt/β-catenin signaling,ccnd2,ground truth,Positive,
+otx2,tbx3,chat,,positive
+dlx2,dlx5,chat,,positive
+dlx2,dlx6,chat,,positive
+gli2,hes1,chat,,positive
+pax6,meis1,chat,,positive
+ascl1,otx2,chat,,positive
+prdm1,otx2,chat,,negative
+nr2e1,pax2,chat,,negative
+ctcf,pax6,chat,,negative
+isl1,pax6,chat,,negative
+lhx3,pax6,chat,,negative
+vax2,pax6,chat,,negative
+otx2,prdm1,chat,,positive
+rorb,prdm1,chat,,positive
+vsx2,prdm1,chat,,negative
+gli3,rax2,chat,,negative
+sox2,rax2,chat,,positive
+onecut1,rxrg,chat,,positive
+otx2,rxrg,chat,,positive
+lhx2,six6,chat,,positive
+neurod1,six6,chat,,positive
+pax6,six6,chat,,positive
+tcf3,six6,chat,,positive
+sox2,sox2,chat,,positive
+gli2,sox8,chat,,positive
+pou4f1,tbr1,chat,,positive
+vsx2,vsx1,chat,,negative
+prdm1,vsx2,chat,,negative
+sox2,vsx2,chat,,positive
+vsx2,vsx2,chat,,positive
+maf,maf,chat,,positive
+pax6,maf,chat,,positive
+pax2,mitf,chat,,positive
+lhx2,otx2,chat,,positive
+pknox1,pax6,chat,,positive
+six3,sox2,chat,,positive
+nfe2l2,atf4,chat,,positive
+crx,tcf7,chat,,positive
+pax6,ascl1,chat,,negative
+rbpj,ascl1,chat,,positive
+ets1,foxd3,chat,,positive
+msx1,foxd3,chat,,positive
+pax7,foxd3,chat,,positive
+gata1,gata2,chat,,negative
+gsc,gsc,chat,,negative
+lhx1,gsc,chat,,positive
+otx2,gsc,chat,,positive
+rbpj,hes1,chat,,positive
+sox1,hes1,chat,,negative
+otx2,hesx1,chat,,positive
+nr2e1,nr2e1,chat,,negative
+sox2,nr2e1,chat,,positive
+ptf1a,prdm13,chat,,positive
+ptf1a,ptf1a,chat,,positive
+tcf3,ptf1a,chat,,positive
+rbpj,ptf1a,chat,,positive
+sox2,six6,chat,,positive
+yy1,snai2,chat,,negative
+ascl1,tlx3,chat,,positive
+pbx1,zic3,chat,,positive
+meis1,zic3,chat,,positive

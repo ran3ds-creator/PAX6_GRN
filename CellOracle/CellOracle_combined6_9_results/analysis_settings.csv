@@ -1,0 +1,8 @@
+python,"3.10.22 | packaged by conda-forge | (main, Oct  6 2026, 23:02:24) [GCC 14.4.0]"
+celloracle,0.20.0
+scanpy,1.11.0
+requested_PCs,20
+network_group,clusters6_9
+p_cutoff,0.001
+weight,coef_abs
+maximum_connections,4000

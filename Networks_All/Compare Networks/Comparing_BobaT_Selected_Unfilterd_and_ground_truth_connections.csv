@@ -1,0 +1,188 @@
+source,target,Found in,BobaT Selected Unfilterd: type,ground truth: type
+PAX6,BCL2,BobaT Selected Unfilterd,negative,
+SOX2,BCL2,BobaT Selected Unfilterd,positive,
+CREB1,BCL2,BobaT Selected Unfilterd,positive,
+MYB,BCL2,BobaT Selected Unfilterd + ground truth,positive,Positive
+MITF,BCL2,BobaT Selected Unfilterd,positive,
+PAX6,CCND1,BobaT Selected Unfilterd + ground truth,negative,Negative
+MITF,CCND1,BobaT Selected Unfilterd,positive,
+POU2F1,CCND1,BobaT Selected Unfilterd,positive,
+SOX2,CCND1,BobaT Selected Unfilterd,positive,
+CCND1,CCND2,BobaT Selected Unfilterd,negative,
+POU2F1,CDH2,BobaT Selected Unfilterd,positive,
+SOX2,CDH2,BobaT Selected Unfilterd,positive,
+MEIS1,CDK4,BobaT Selected Unfilterd,negative,
+CREB1,CDK4,BobaT Selected Unfilterd,positive,
+MITF,CDK4,BobaT Selected Unfilterd,positive,
+SOX2,DKK1,BobaT Selected Unfilterd,negative,
+CCND1,EMX2,BobaT Selected Unfilterd,negative,
+SOX2,FOXD3,BobaT Selected Unfilterd,positive,
+RORB,FZD5,BobaT Selected Unfilterd,positive,
+SOX2,FZD5,BobaT Selected Unfilterd,positive,
+CREB1,FZD5,BobaT Selected Unfilterd,negative,
+CREB1,GAS1,BobaT Selected Unfilterd,negative,
+SOX2,GAS1,BobaT Selected Unfilterd,positive,
+MITF,HES1,BobaT Selected Unfilterd,negative,
+CREB1,HES1,BobaT Selected Unfilterd,positive,
+THRB,HES1,BobaT Selected Unfilterd,positive,
+MEIS1,HES1,BobaT Selected Unfilterd,negative,
+MEIS1,LHX2,BobaT Selected Unfilterd,positive,
+SOX2,LHX2,BobaT Selected Unfilterd,negative,
+CREB1,LHX2,BobaT Selected Unfilterd,negative,
+MITF,LHX2,BobaT Selected Unfilterd,negative,
+CREB1,LIX1,BobaT Selected Unfilterd,positive,
+MEIS1,LIX1,BobaT Selected Unfilterd,negative,
+SOX2,LIX1,BobaT Selected Unfilterd,negative,
+CREB1,LRP6,BobaT Selected Unfilterd,positive,
+MEIS1,LRP6,BobaT Selected Unfilterd,negative,
+SOX2,MAB21L1,BobaT Selected Unfilterd,negative,
+CREB1,MAB21L1,BobaT Selected Unfilterd,negative,
+POU2F1,MAB21L1,BobaT Selected Unfilterd,positive,
+POU2F1,MEF2C,BobaT Selected Unfilterd,positive,
+RORB,MEF2C,BobaT Selected Unfilterd,negative,
+MITF,MEF2C,BobaT Selected Unfilterd,positive,
+CCND1,MEIS1,BobaT Selected Unfilterd,negative,
+SOX2,MEIS1,BobaT Selected Unfilterd,negative,
+CREB1,MEIS1,BobaT Selected Unfilterd,negative,
+MITF,MEIS1,BobaT Selected Unfilterd,negative,
+CRX,MEIS1,BobaT Selected Unfilterd,negative,
+MITF,MEIS2,BobaT Selected Unfilterd,negative,
+MYB,MEIS2,BobaT Selected Unfilterd,negative,
+SOX2,MEIS2,BobaT Selected Unfilterd,positive,
+CREB1,MITF,BobaT Selected Unfilterd + ground truth,negative,Positive
+MYB,MITF,BobaT Selected Unfilterd,positive,
+SOX2,MYB,BobaT Selected Unfilterd,negative,
+SOX2,NEUROG2,BobaT Selected Unfilterd,negative,
+PAX6,NEUROG2,BobaT Selected Unfilterd + ground truth,positive,Positive
+CREB1,NRL,BobaT Selected Unfilterd,positive,
+SOX2,NRL,BobaT Selected Unfilterd,positive,
+PAX6,NRL,BobaT Selected Unfilterd,positive,
+SOX2,ONECUT1,BobaT Selected Unfilterd,positive,
+PAX6,OTX2,BobaT Selected Unfilterd,negative,
+POU2F1,OTX2,BobaT Selected Unfilterd,negative,
+SOX2,OTX2,BobaT Selected Unfilterd + ground truth,positive,Positive
+THRB,OTX2,BobaT Selected Unfilterd,positive,
+SOX2,PAK3,BobaT Selected Unfilterd,positive,
+CREB1,PAK3,BobaT Selected Unfilterd,positive,
+RORB,PAK3,BobaT Selected Unfilterd,positive,
+SOX2,PAX2,BobaT Selected Unfilterd,positive,
+SOX2,PAX6,BobaT Selected Unfilterd + ground truth,positive,Positive
+POU2F1,PAX6,BobaT Selected Unfilterd + ground truth,negative,Positive
+THRB,PAX6,BobaT Selected Unfilterd,positive,
+PAX6,POU2F1,BobaT Selected Unfilterd,negative,
+CCND1,POU2F1,BobaT Selected Unfilterd,positive,
+SOX2,POU2F1,BobaT Selected Unfilterd,positive,
+SOX2,PROX1,BobaT Selected Unfilterd,negative,
+SOX2,RAX,BobaT Selected Unfilterd + ground truth,positive,Positive
+POU2F1,ROBO1,BobaT Selected Unfilterd,positive,
+MITF,ROBO1,BobaT Selected Unfilterd,positive,
+SOX2,ROBO1,BobaT Selected Unfilterd,negative,
+MYB,RORB,BobaT Selected Unfilterd,positive,
+MITF,RORB,BobaT Selected Unfilterd,positive,
+THRB,RORB,BobaT Selected Unfilterd,negative,
+SOX2,RORB,BobaT Selected Unfilterd,negative,
+CRX,SEMA3F,BobaT Selected Unfilterd,negative,
+SOX2,SEMA3F,BobaT Selected Unfilterd,positive,
+MITF,SHH,BobaT Selected Unfilterd,positive,
+SOX2,SHH,BobaT Selected Unfilterd + ground truth,positive,Positive
+SOX2,SIX3,BobaT Selected Unfilterd,positive,
+MEIS1,SIX3,BobaT Selected Unfilterd,positive,
+CCND1,SOX4,BobaT Selected Unfilterd,positive,
+CREB1,SOX4,BobaT Selected Unfilterd,negative,
+MYB,SOX5,BobaT Selected Unfilterd,negative,
+MEIS1,SOX5,BobaT Selected Unfilterd,negative,
+POU2F1,SOX5,BobaT Selected Unfilterd,positive,
+MITF,SOX5,BobaT Selected Unfilterd,positive,
+SOX2,SOX5,BobaT Selected Unfilterd,positive,
+MYB,SP8,BobaT Selected Unfilterd,negative,
+MITF,SP8,BobaT Selected Unfilterd,positive,
+SOX2,SP8,BobaT Selected Unfilterd,positive,
+CREB1,SP8,BobaT Selected Unfilterd,positive,
+POU2F1,SP8,BobaT Selected Unfilterd,positive,
+SOX2,TGFB2,BobaT Selected Unfilterd,positive,
+MITF,TGFB2,BobaT Selected Unfilterd,positive,
+RORB,THRB,BobaT Selected Unfilterd,negative,
+SOX2,THRB,BobaT Selected Unfilterd,positive,
+MITF,THRB,BobaT Selected Unfilterd,positive,
+CREB1,THRB,BobaT Selected Unfilterd,positive,
+MITF,WNT2B,BobaT Selected Unfilterd,negative,
+POU2F1,WNT3A,BobaT Selected Unfilterd,positive,
+RORB,ZEB2,BobaT Selected Unfilterd,positive,
+MEIS1,ZEB2,BobaT Selected Unfilterd,positive,
+MYB,ZEB2,BobaT Selected Unfilterd,positive,
+CREB1,ZEB2,BobaT Selected Unfilterd,negative,
+MITF,ZEB2,BobaT Selected Unfilterd,negative,
+POU2F1,ZEB2,BobaT Selected Unfilterd,positive,
+CRX,NRL,ground truth,,Positive
+CRX,OTX2,ground truth,,Positive
+FOXD3,MITF,ground truth,,Negative
+foxn4,ptf1a,ground truth,,Positive
+HES1,OTX2,ground truth,,Negative
+LHX2,PAX6,ground truth,,Positive
+LHX2,RAX,ground truth,,Positive
+LHX2,vsx2,ground truth,,Positive
+MEIS1,PAX6,ground truth,,Positive
+MEIS2,PAX6,ground truth,,Positive
+MYB,PAX6,ground truth,,Positive
+NEUROG2,atoh7,ground truth,,Positive
+NRL,MEF2C,ground truth,,Positive
+NRL,RORB,ground truth,,Positive
+ONECUT1,THRB,ground truth,,Positive
+OTX2,CRX,ground truth,,Positive
+OTX2,NRL,ground truth,,Positive
+OTX2,OTX2,ground truth,,Positive
+OTX2,RAX,ground truth,,Positive
+OTX2,THRB,ground truth,,Positive
+PAX2,PAX6,ground truth,,Negative
+PAX6,atoh7,ground truth,,Positive
+PAX6,CRX,ground truth,,Negative
+PAX6,dmrta1,ground truth,,Positive
+PAX6,EMX2,ground truth,,Negative
+PAX6,MITF,ground truth,,Positive
+PAX6,PAX2,ground truth,,Negative
+PAX6,PAX6,ground truth,,Positive
+PAX6,PROX1,ground truth,,Positive
+PAX6,SIX3,ground truth,,Positive
+PAX6,SOX2,ground truth,,Positive
+PAX6,SOX4,ground truth,,Positive
+PAX6,ZEB2,ground truth,,Positive
+RAX,OTX2,ground truth,,Positive
+RAX,RAX,ground truth,,Positive
+RORB,NRL,ground truth,,Positive
+RORB,ptf1a,ground truth,,Positive
+SIX3,PAX6,ground truth,,Positive
+vax1,PAX6,ground truth,,Negative
+vsx2,MITF,ground truth,,Negative
+zeb1,MYB,ground truth,,Negative
+ZEB2,PAX6,ground truth,,Positive
+ZEB2,ptf1a,ground truth,,Positive
+ZEB2,ZEB2,ground truth,,Positive
+LHX2,GAS1,ground truth,,Positive
+LHX2,ROBO1,ground truth,,Negative
+PAX6,asl1,ground truth,,Positive
+PAX6,CDH2,ground truth,,Positive
+PAX6,CDK4,ground truth,,Positive
+PAX6,DKK1,ground truth,,Positive
+PAX6,ins2,ground truth,,Positive
+PAX6,LIX1,ground truth,,Positive
+PAX6,MAB21L1,ground truth,,Positive
+PAX6,TGFB2,ground truth,,Positive
+SOX2,asl1,ground truth,,Positive
+SP8,CCND1,ground truth,,Positive
+zeb1,PAK3,ground truth,,Negative
+ZEB2,bmp7.1,ground truth,,Negative
+ZEB2,SEMA3F,ground truth,,Negative
+DKK1,LRP6,ground truth,,Binding / inhibition
+DKK1,wnt/β-catenin signaling,ground truth,,Negative
+WNT3A,FZD5,ground truth,,Binding
+FZD5,wnt/β-catenin signaling,ground truth,,Positive
+bmp7.1,DKK1,ground truth,,Positive
+bmp signaling,PAX6,ground truth,,Positive
+PAX6,fst,ground truth,,Positive
+fst,tgfβ/activin signaling,ground truth,,Negative
+tgfβ signaling,PAX6,ground truth,,Negative
+tgfβ/activin signaling,WNT2B,ground truth,,Positive
+tgfβ/activin signaling,MITF,ground truth,,Positive
+SOX5,wnt/β-catenin signaling,ground truth,,Negative
+wnt/β-catenin signaling,CCND1,ground truth,,Positive
+wnt/β-catenin signaling,CCND2,ground truth,,Positive

@@ -1,0 +1,164 @@
+source,target,Found in,ground truth: type,gemini: type
+creb1,mitf,ground truth,Positive,
+crx,nrl,ground truth + gemini,Positive,positive
+crx,otx2,ground truth + gemini,Positive,positive
+foxd3,mitf,ground truth,Negative,
+foxn4,ptf1a,ground truth,Positive,
+hes1,otx2,ground truth,Negative,
+lhx2,pax6,ground truth,Positive,
+lhx2,rax,ground truth + gemini,Positive,positive
+lhx2,vsx2,ground truth + gemini,Positive,positive
+meis1,pax6,ground truth + gemini,Positive,positive
+meis2,pax6,ground truth + gemini,Positive,positive
+myb,pax6,ground truth,Positive,
+neurog2,atoh7,ground truth,Positive,
+nrl,mef2c,ground truth + gemini,Positive,positive
+nrl,rorb,ground truth + gemini,Positive,positive
+onecut1,thrb,ground truth + gemini,Positive,positive
+otx2,crx,ground truth + gemini,Positive,positive
+otx2,nrl,ground truth + gemini,Positive,positive
+otx2,otx2,ground truth + gemini,Positive,positive
+otx2,rax,ground truth + gemini,Positive,positive
+otx2,thrb,ground truth + gemini,Positive,positive
+pax2,pax6,ground truth + gemini,Negative,negative
+pax6,atoh7,ground truth,Positive,
+pax6,crx,ground truth + gemini,Negative,negative
+pax6,dmrta1,ground truth,Positive,
+pax6,emx2,ground truth,Negative,
+pax6,mitf,ground truth + gemini,Positive,positive
+pax6,neurog2,ground truth + gemini,Positive,positive
+pax6,pax2,ground truth + gemini,Negative,negative
+pax6,pax6,ground truth + gemini,Positive,positive
+pax6,prox1,ground truth,Positive,
+pax6,six3,ground truth,Positive,
+pax6,sox2,ground truth + gemini,Positive,positive
+pax6,sox4,ground truth,Positive,
+pax6,zeb2,ground truth,Positive,
+pou2f1,pax6,ground truth + gemini,Positive,positive
+rax,otx2,ground truth,Positive,
+rax,rax,ground truth,Positive,
+rorb,nrl,ground truth + gemini,Positive,positive
+rorb,ptf1a,ground truth,Positive,
+six3,pax6,ground truth + gemini,Positive,positive
+sox2,otx2,ground truth + gemini,Positive,positive
+sox2,pax6,ground truth + gemini,Positive,positive
+sox2,rax,ground truth + gemini,Positive,positive
+vax1,pax6,ground truth + gemini,Negative,negative
+vsx2,mitf,ground truth + gemini,Negative,negative
+zeb1,myb,ground truth,Negative,
+zeb2,pax6,ground truth,Positive,
+zeb2,ptf1a,ground truth,Positive,
+zeb2,zeb2,ground truth,Positive,
+lhx2,gas1,ground truth,Positive,
+lhx2,robo1,ground truth,Negative,
+myb,bcl2,ground truth,Positive,
+pax6,asl1,ground truth,Positive,
+pax6,ccnd1,ground truth,Negative,
+pax6,cdh2,ground truth,Positive,
+pax6,cdk4,ground truth,Positive,
+pax6,dkk1,ground truth,Positive,
+pax6,ins2,ground truth,Positive,
+pax6,lix1,ground truth,Positive,
+pax6,mab21l1,ground truth,Positive,
+pax6,tgfb2,ground truth,Positive,
+sox2,asl1,ground truth,Positive,
+sox2,shh,ground truth,Positive,
+sp8,ccnd1,ground truth,Positive,
+zeb1,pak3,ground truth,Negative,
+zeb2,bmp7.1,ground truth,Negative,
+zeb2,sema3f,ground truth,Negative,
+dkk1,lrp6,ground truth,Binding / inhibition,
+dkk1,wnt/β-catenin signaling,ground truth,Negative,
+wnt3a,fzd5,ground truth,Binding,
+fzd5,wnt/β-catenin signaling,ground truth,Positive,
+bmp7.1,dkk1,ground truth,Positive,
+bmp signaling,pax6,ground truth,Positive,
+pax6,fst,ground truth,Positive,
+fst,tgfβ/activin signaling,ground truth,Negative,
+tgfβ signaling,pax6,ground truth,Negative,
+tgfβ/activin signaling,wnt2b,ground truth,Positive,
+tgfβ/activin signaling,mitf,ground truth,Positive,
+sox5,wnt/β-catenin signaling,ground truth,Negative,
+wnt/β-catenin signaling,ccnd1,ground truth,Positive,
+wnt/β-catenin signaling,ccnd2,ground truth,Positive,
+sox2,rax2,gemini,,positive
+nr2e1,rax2,gemini,,positive
+gli3,rax2,gemini,,negative
+hes1,rax2,gemini,,negative
+pax6,six6,gemini,,positive
+lhx2,six6,gemini,,positive
+vax2,pax6,gemini,,negative
+nr2f1,pax6,gemini,,negative
+nr2f2,pax6,gemini,,negative
+nr2f1,otx2,gemini,,positive
+nr2f2,otx2,gemini,,positive
+sp1,otx2,gemini,,positive
+isl1,pax6,gemini,,negative
+lhx3,pax6,gemini,,negative
+vsx2,vsx2,gemini,,positive
+sox2,vsx2,gemini,,positive
+sox2,myb,gemini,,positive
+vsx2,vsx1,gemini,,negative
+lhx2,hes1,gemini,,positive
+lhx2,hes5.1,gemini,,positive
+lhx2,hes5.2,gemini,,positive
+lhx2,sox9,gemini,,positive
+pax2,mitf,gemini,,positive
+mitf,mitf,gemini,,positive
+pax6,tfec,gemini,,positive
+mitf,tfec,gemini,,positive
+pax6,sox9,gemini,,negative
+zeb1,mitf,gemini,,negative
+pax6,ascl1,gemini,,positive
+isl1,ebf3,gemini,,positive
+ascl1,otx2,gemini,,positive
+neurog2,otx2,gemini,,positive
+otx2,prdm1,gemini,,positive
+rorb,prdm1,gemini,,positive
+prdm1,vsx2,gemini,,negative
+vsx2,prdm1,gemini,,negative
+prdm1,otx2,gemini,,negative
+otx2,vsx2,gemini,,positive
+crx,vsx2,gemini,,positive
+pou3f2,vsx2,gemini,,positive
+crx,crx,gemini,,positive
+nrl,crx,gemini,,positive
+neurod1,thrb,gemini,,positive
+tcf3,thrb,gemini,,positive
+crx,mef2c,gemini,,positive
+nrl,esrrb,gemini,,positive
+nrl,kdm5b,gemini,,positive
+nrl,jun,gemini,,negative
+neurod1,six6,gemini,,positive
+six3,sox2,gemini,,positive
+sox2,sox2,gemini,,positive
+pknox1,pax6,gemini,,positive
+ptf1a,prdm13,gemini,,positive
+rbpj,prdm13,gemini,,positive
+tcf3,prdm13,gemini,,positive
+ptf1a,ptf1a,gemini,,negative
+rbpj,ptf1a,gemini,,positive
+tcf3,ptf1a,gemini,,positive
+prdm13,ptf1a,gemini,,negative
+ptf1a,neurog2,gemini,,positive
+rbpj,neurog2,gemini,,positive
+tcf3,neurog2,gemini,,positive
+prdm13,olig2,gemini,,negative
+ptf1a,olig2,gemini,,negative
+prdm13,prdm12,gemini,,negative
+neurog2,prdm12,gemini,,negative
+prdm13,tlx3,gemini,,negative
+ascl1,tlx3,gemini,,negative
+sox2,six6,gemini,,positive
+sox3,six6,gemini,,positive
+hes1,hes1,gemini,,negative
+hes1,ascl1,gemini,,negative
+hes1,tlx3,gemini,,negative
+rbpj,hes1,gemini,,positive
+rbpj,hes5.1,gemini,,positive
+rbpj,hes5.2,gemini,,positive
+myt1,hes1,gemini,,negative
+barhl1,barhl1,gemini,,positive
+barhl2,barhl1,gemini,,positive
+isl1,lhx3,gemini,,positive
+pitx1,lhx3,gemini,,positive

@@ -1,0 +1,183 @@
+source,target,Found in,Cell Oracle (100): Type,Ground Truth: type
+pax6,fgfr3,Cell Oracle (100),Positive,
+foxd1,fgfr3,Cell Oracle (100),Positive,
+rorb,vsx1,Cell Oracle (100),Positive,
+foxd1,flrt3,Cell Oracle (100),Positive,
+sox5,LOC733712,Cell Oracle (100),Negative,
+rorb,rgma,Cell Oracle (100),Negative,
+e2f7,LOC733945,Cell Oracle (100),Positive,
+e2f7,brca1,Cell Oracle (100),Positive,
+nr2f2,esam,Cell Oracle (100),Negative,
+sox5,vsx1,Cell Oracle (100),Negative,
+vax2,sfrp2,Cell Oracle (100),Positive,
+nr2f2,nrp2,Cell Oracle (100),Negative,
+vax2,bmper,Cell Oracle (100),Negative,
+sox5,ctsv,Cell Oracle (100),Negative,
+msx1,angptl1,Cell Oracle (100),Negative,
+rorb,chrd.1,Cell Oracle (100),Negative,
+etv1,slc38a3,Cell Oracle (100),Positive,
+e2f7,ccnb1.2,Cell Oracle (100),Negative,
+foxn4,fgfr3,Cell Oracle (100),Positive,
+nr2f2,mcm2,Cell Oracle (100),Negative,
+vax2,efnb2,Cell Oracle (100),Negative,
+rorb,fam172a,Cell Oracle (100),Positive,
+sox5,LOC100170429,Cell Oracle (100),Negative,
+etv1,esam,Cell Oracle (100),Positive,
+meis1,LOC100145533,Cell Oracle (100),Negative,
+nr2f2,cdca7,Cell Oracle (100),Negative,
+lhx9,sema6d,Cell Oracle (100),Negative,
+meis1,nrp2,Cell Oracle (100),Positive,
+vax2,LOC100145533,Cell Oracle (100),Negative,
+nr2f2,foxd1,Cell Oracle (100),Positive,
+rorb,efna5,Cell Oracle (100),Positive,
+vax1,arhgap29,Cell Oracle (100),Positive,
+sox5,LOC394967,Cell Oracle (100),Negative,
+sox5,xylt1,Cell Oracle (100),Positive,
+etv1,sema3f,Cell Oracle (100),Positive,
+vax2,pax2,Cell Oracle (100),Positive,
+foxd1,bmper,Cell Oracle (100),Negative,
+meis1,magi3,Cell Oracle (100),Positive,
+rorb,tspan9,Cell Oracle (100),Positive,
+rorb,epha4,Cell Oracle (100),Negative,
+klf13,fucolectin,Cell Oracle (100),Negative,
+e2f7,efna5,Cell Oracle (100),Negative,
+foxd1,arhgap29,Cell Oracle (100),Positive,
+e2f7,dck.2,Cell Oracle (100),Positive,
+vsx1,bambi,Cell Oracle (100),Positive,
+sox5,fto,Cell Oracle (100),Positive,
+rorb,arhgef9,Cell Oracle (100),Positive,
+zic4,atp2b3,Cell Oracle (100),Negative,
+stat1,angptl1,Cell Oracle (100),Positive,
+lhx9,tbl1x,Cell Oracle (100),Positive,
+gli1,tmtc2,Cell Oracle (100),Positive,
+e2f7,rrm2.2,Cell Oracle (100),Positive,
+foxp4,bmpr1b,Cell Oracle (100),Positive,
+nr2f2,dip2c,Cell Oracle (100),Positive,
+myb,foxp4,Cell Oracle (100),Negative,
+lhx9,cuedc1,Cell Oracle (100),Positive,
+meis1,dip2c,Cell Oracle (100),Positive,
+etv1,rasgef1a,Cell Oracle (100),Positive,
+gli1,rbp1,Cell Oracle (100),Positive,
+sox5,cd9,Cell Oracle (100),Negative,
+meis1,LOC733712,Cell Oracle (100),Negative,
+vax2,epcam,Cell Oracle (100),Negative,
+rfx3,sox5,Cell Oracle (100),Positive,
+foxd1,rbp1,Cell Oracle (100),Positive,
+meis1,celf2,Cell Oracle (100),Positive,
+rorb,arhgap29,Cell Oracle (100),Positive,
+nr2f2,krt70,Cell Oracle (100),Negative,
+foxd1,tcf7l2,Cell Oracle (100),Negative,
+nr2f1,LOC100145533,Cell Oracle (100),Negative,
+meis1,ctnnal1,Cell Oracle (100),Positive,
+sox5,atp2b3,Cell Oracle (100),Positive,
+myb,atp2b3,Cell Oracle (100),Negative,
+nr2f1,vsx1,Cell Oracle (100),Negative,
+rxra,fucolectin,Cell Oracle (100),Negative,
+vax1,vsx1,Cell Oracle (100),Positive,
+myb,foxn4,Cell Oracle (100),Positive,
+msx1,ctsv,Cell Oracle (100),Negative,
+rorb,efnb2,Cell Oracle (100),Positive,
+vax2,chrd.1,Cell Oracle (100),Positive,
+nr2f2,pcna,Cell Oracle (100),Negative,
+vax2,vstm2b,Cell Oracle (100),Positive,
+ventx2.2,LOC100145533,Cell Oracle (100),Positive,
+msx1,vsx1,Cell Oracle (100),Positive,
+nfia,efna5,Cell Oracle (100),Positive,
+msx1,cdca7,Cell Oracle (100),Positive,
+nr2f2,chrd.1,Cell Oracle (100),Negative,
+sox5,kmt5a,Cell Oracle (100),Positive,
+nr2f1,foxp4,Cell Oracle (100),Positive,
+vsx1,tbx3,Cell Oracle (100),Positive,
+nr2f1,nr2f2,Cell Oracle (100),Positive,
+vax1,pax2,Cell Oracle (100),Positive,
+rorb,pdgfa,Cell Oracle (100),Positive,
+etv1,mcm2,Cell Oracle (100),Negative,
+msx1,rgma,Cell Oracle (100),Negative,
+lhx9,st3gal1,Cell Oracle (100),Positive,
+barhl1,epha4,Cell Oracle (100),Positive,
+lhx9,fam172a,Cell Oracle (100),Positive,
+klf13,LOC733521,Cell Oracle (100),Negative,
+foxd1,sema6d,Cell Oracle (100),Negative,
+nr2f2,robo1,Cell Oracle (100),Positive,
+creb1,mitf,Ground Truth,,Positive
+crx,nrl,Ground Truth,,Positive
+crx,otx2,Ground Truth,,Positive
+foxd3,mitf,Ground Truth,,Negative
+foxn4,ptf1a,Ground Truth,,Positive
+hes1,otx2,Ground Truth,,Negative
+lhx2,pax6,Ground Truth,,Positive
+lhx2,rax,Ground Truth,,Positive
+lhx2,vsx2,Ground Truth,,Positive
+meis1,pax6,Ground Truth,,Positive
+meis2,pax6,Ground Truth,,Positive
+myb,pax6,Ground Truth,,Positive
+neurog2,atoh7,Ground Truth,,Positive
+nrl,mef2c,Ground Truth,,Positive
+nrl,rorb,Ground Truth,,Positive
+onecut1,thrb,Ground Truth,,Positive
+otx2,crx,Ground Truth,,Positive
+otx2,nrl,Ground Truth,,Positive
+otx2,otx2,Ground Truth,,Positive
+otx2,rax,Ground Truth,,Positive
+otx2,thrb,Ground Truth,,Positive
+pax2,pax6,Ground Truth,,Negative
+pax6,atoh7,Ground Truth,,Positive
+pax6,crx,Ground Truth,,Negative
+pax6,dmrta1,Ground Truth,,Positive
+pax6,emx2,Ground Truth,,Negative
+pax6,mitf,Ground Truth,,Positive
+pax6,neurog2,Ground Truth,,Positive
+pax6,pax2,Ground Truth,,Negative
+pax6,pax6,Ground Truth,,Positive
+pax6,prox1,Ground Truth,,Positive
+pax6,six3,Ground Truth,,Positive
+pax6,sox2,Ground Truth,,Positive
+pax6,sox4,Ground Truth,,Positive
+pax6,zeb2,Ground Truth,,Positive
+pou2f1,pax6,Ground Truth,,Positive
+rax,otx2,Ground Truth,,Positive
+rax,rax,Ground Truth,,Positive
+rorb,nrl,Ground Truth,,Positive
+rorb,ptf1a,Ground Truth,,Positive
+six3,pax6,Ground Truth,,Positive
+sox2,otx2,Ground Truth,,Positive
+sox2,pax6,Ground Truth,,Positive
+sox2,rax,Ground Truth,,Positive
+vax1,pax6,Ground Truth,,Negative
+vsx2,mitf,Ground Truth,,Negative
+zeb1,myb,Ground Truth,,Negative
+zeb2,pax6,Ground Truth,,Positive
+zeb2,ptf1a,Ground Truth,,Positive
+zeb2,zeb2,Ground Truth,,Positive
+lhx2,gas1,Ground Truth,,Positive
+lhx2,robo1,Ground Truth,,Negative
+myb,bcl2,Ground Truth,,Positive
+pax6,asl1,Ground Truth,,Positive
+pax6,ccnd1,Ground Truth,,Negative
+pax6,cdh2,Ground Truth,,Positive
+pax6,cdk4,Ground Truth,,Positive
+pax6,dkk1,Ground Truth,,Positive
+pax6,ins2,Ground Truth,,Positive
+pax6,lix1,Ground Truth,,Positive
+pax6,mab21l1,Ground Truth,,Positive
+pax6,tgfb2,Ground Truth,,Positive
+sox2,asl1,Ground Truth,,Positive
+sox2,shh,Ground Truth,,Positive
+sp8,ccnd1,Ground Truth,,Positive
+zeb1,pak3,Ground Truth,,Negative
+zeb2,bmp7.1,Ground Truth,,Negative
+zeb2,sema3f,Ground Truth,,Negative
+dkk1,lrp6,Ground Truth,,Binding / inhibition
+dkk1,wnt/β-catenin signaling,Ground Truth,,Negative
+wnt3a,fzd5,Ground Truth,,Binding
+fzd5,wnt/β-catenin signaling,Ground Truth,,Positive
+bmp7.1,dkk1,Ground Truth,,Positive
+bmp signaling,pax6,Ground Truth,,Positive
+pax6,fst,Ground Truth,,Positive
+fst,tgfβ/activin signaling,Ground Truth,,Negative
+tgfβ signaling,pax6,Ground Truth,,Negative
+tgfβ/activin signaling,wnt2b,Ground Truth,,Positive
+tgfβ/activin signaling,mitf,Ground Truth,,Positive
+sox5,wnt/β-catenin signaling,Ground Truth,,Negative
+wnt/β-catenin signaling,ccnd1,Ground Truth,,Positive
+wnt/β-catenin signaling,ccnd2,Ground Truth,,Positive

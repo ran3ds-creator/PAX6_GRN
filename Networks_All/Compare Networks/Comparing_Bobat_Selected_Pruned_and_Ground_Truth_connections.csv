@@ -1,0 +1,100 @@
+source,target,Found in,Bobat Selected Pruned: type,Ground Truth: type
+PAX6,CCND1,Bobat Selected Pruned + Ground Truth,negative,Negative
+MITF,CCND1,Bobat Selected Pruned,positive,
+POU2F1,CCND1,Bobat Selected Pruned,positive,
+SOX2,CCND1,Bobat Selected Pruned,positive,
+CREB1,MITF,Bobat Selected Pruned + Ground Truth,negative,Positive
+MYB,MITF,Bobat Selected Pruned,positive,
+SOX2,MYB,Bobat Selected Pruned,negative,
+SOX2,PAX6,Bobat Selected Pruned + Ground Truth,positive,Positive
+POU2F1,PAX6,Bobat Selected Pruned + Ground Truth,negative,Positive
+THRB,PAX6,Bobat Selected Pruned,positive,
+PAX6,POU2F1,Bobat Selected Pruned,negative,
+CCND1,POU2F1,Bobat Selected Pruned,positive,
+SOX2,POU2F1,Bobat Selected Pruned,positive,
+MYB,RORB,Bobat Selected Pruned,positive,
+MITF,RORB,Bobat Selected Pruned,positive,
+THRB,RORB,Bobat Selected Pruned,negative,
+SOX2,RORB,Bobat Selected Pruned,negative,
+RORB,THRB,Bobat Selected Pruned,negative,
+SOX2,THRB,Bobat Selected Pruned,positive,
+MITF,THRB,Bobat Selected Pruned,positive,
+CREB1,THRB,Bobat Selected Pruned,positive,
+crx,nrl,Ground Truth,,Positive
+crx,otx2,Ground Truth,,Positive
+foxd3,MITF,Ground Truth,,Negative
+foxn4,ptf1a,Ground Truth,,Positive
+hes1,otx2,Ground Truth,,Negative
+lhx2,PAX6,Ground Truth,,Positive
+lhx2,rax,Ground Truth,,Positive
+lhx2,vsx2,Ground Truth,,Positive
+meis1,PAX6,Ground Truth,,Positive
+meis2,PAX6,Ground Truth,,Positive
+MYB,PAX6,Ground Truth,,Positive
+neurog2,atoh7,Ground Truth,,Positive
+nrl,mef2c,Ground Truth,,Positive
+nrl,RORB,Ground Truth,,Positive
+onecut1,THRB,Ground Truth,,Positive
+otx2,crx,Ground Truth,,Positive
+otx2,nrl,Ground Truth,,Positive
+otx2,otx2,Ground Truth,,Positive
+otx2,rax,Ground Truth,,Positive
+otx2,THRB,Ground Truth,,Positive
+pax2,PAX6,Ground Truth,,Negative
+PAX6,atoh7,Ground Truth,,Positive
+PAX6,crx,Ground Truth,,Negative
+PAX6,dmrta1,Ground Truth,,Positive
+PAX6,emx2,Ground Truth,,Negative
+PAX6,MITF,Ground Truth,,Positive
+PAX6,neurog2,Ground Truth,,Positive
+PAX6,pax2,Ground Truth,,Negative
+PAX6,PAX6,Ground Truth,,Positive
+PAX6,prox1,Ground Truth,,Positive
+PAX6,six3,Ground Truth,,Positive
+PAX6,SOX2,Ground Truth,,Positive
+PAX6,sox4,Ground Truth,,Positive
+PAX6,zeb2,Ground Truth,,Positive
+rax,otx2,Ground Truth,,Positive
+rax,rax,Ground Truth,,Positive
+RORB,nrl,Ground Truth,,Positive
+RORB,ptf1a,Ground Truth,,Positive
+six3,PAX6,Ground Truth,,Positive
+SOX2,otx2,Ground Truth,,Positive
+SOX2,rax,Ground Truth,,Positive
+vax1,PAX6,Ground Truth,,Negative
+vsx2,MITF,Ground Truth,,Negative
+zeb1,MYB,Ground Truth,,Negative
+zeb2,PAX6,Ground Truth,,Positive
+zeb2,ptf1a,Ground Truth,,Positive
+zeb2,zeb2,Ground Truth,,Positive
+lhx2,gas1,Ground Truth,,Positive
+lhx2,robo1,Ground Truth,,Negative
+MYB,bcl2,Ground Truth,,Positive
+PAX6,asl1,Ground Truth,,Positive
+PAX6,cdh2,Ground Truth,,Positive
+PAX6,cdk4,Ground Truth,,Positive
+PAX6,dkk1,Ground Truth,,Positive
+PAX6,ins2,Ground Truth,,Positive
+PAX6,lix1,Ground Truth,,Positive
+PAX6,mab21l1,Ground Truth,,Positive
+PAX6,tgfb2,Ground Truth,,Positive
+SOX2,asl1,Ground Truth,,Positive
+SOX2,shh,Ground Truth,,Positive
+sp8,CCND1,Ground Truth,,Positive
+zeb1,pak3,Ground Truth,,Negative
+zeb2,bmp7.1,Ground Truth,,Negative
+zeb2,sema3f,Ground Truth,,Negative
+dkk1,lrp6,Ground Truth,,Binding / inhibition
+dkk1,wnt/β-catenin signaling,Ground Truth,,Negative
+wnt3a,fzd5,Ground Truth,,Binding
+fzd5,wnt/β-catenin signaling,Ground Truth,,Positive
+bmp7.1,dkk1,Ground Truth,,Positive
+bmp signaling,PAX6,Ground Truth,,Positive
+PAX6,fst,Ground Truth,,Positive
+fst,tgfβ/activin signaling,Ground Truth,,Negative
+tgfβ signaling,PAX6,Ground Truth,,Negative
+tgfβ/activin signaling,wnt2b,Ground Truth,,Positive
+tgfβ/activin signaling,MITF,Ground Truth,,Positive
+sox5,wnt/β-catenin signaling,Ground Truth,,Negative
+wnt/β-catenin signaling,CCND1,Ground Truth,,Positive
+wnt/β-catenin signaling,ccnd2,Ground Truth,,Positive

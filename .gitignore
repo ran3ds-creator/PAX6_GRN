@@ -3,3 +3,10 @@
 Stage18_Data.h5ad
 *.loom
 .ipynb_checkpoints/
+
+# Large local data files
+*.h5ad
+
+# Local ranking databases and notebook checkpoints
+*.feather
+.ipynb_checkpoints/

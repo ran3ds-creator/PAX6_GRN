@@ -1,0 +1,120 @@
+source,target,Found in,Pysenic Selected: type,Pysenic Selected: regulon_weight,Ground Truth: type
+POU2F1,NRL,Pysenic Selected,positive,2.7731660948129044,
+PAX6,GAS1,Pysenic Selected,positive,1.5681425815063306,
+VAX1,GAS1,Pysenic Selected,negative,1.342825655695146,
+PAX6,MEIS1,Pysenic Selected,positive,1.2961546315254666,
+PAX6,SEMA3F,Pysenic Selected,negative,1.1798957377912975,
+MEIS1,SP8,Pysenic Selected,negative,1.1005621872711049,
+POU2F1,NEUROG2,Pysenic Selected,positive,0.9383707391515124,
+PAX2,ROBO1,Pysenic Selected,negative,0.7872152101795921,
+MYB,RORB,Pysenic Selected,negative,0.7484651339510308,
+PAX6,RORB,Pysenic Selected,positive,0.6976987412738792,
+LHX2,PAX6,Pysenic Selected + Ground Truth,positive,0.689333554024632,Positive
+MEF2C,POU2F1,Pysenic Selected,positive,0.5757097611127755,
+MEIS1,MEF2C,Pysenic Selected,negative,0.5628653265359831,
+ZEB1,PAX6,Pysenic Selected,negative,0.5384919313075339,
+PAX6,SOX5,Pysenic Selected,negative,0.4425922610559332,
+PAX6,SIX3,Pysenic Selected + Ground Truth,positive,0.4359307165565012,Positive
+PAX6,EMX2,Pysenic Selected + Ground Truth,positive,0.430668686221369,Negative
+MEIS1,LIX1,Pysenic Selected,negative,0.3973324255206844,
+MEIS1,SOX2,Pysenic Selected,negative,0.3935291323183458,
+CRX,CCND2,Pysenic Selected,positive,0.3642132230742452,
+PAX6,MEF2C,Pysenic Selected,negative,0.3532816408672535,
+CREB1,GAS1,Pysenic Selected,positive,0.3274863772476403,
+PAX6,CCND1,Pysenic Selected + Ground Truth,negative,0.2970331797737075,Negative
+MEIS1,SOX5,Pysenic Selected,negative,0.2967884820298441,
+SP8,MEF2C,Pysenic Selected,positive,0.2449769251519131,
+ZEB1,PAK3,Pysenic Selected + Ground Truth,negative,0.2444651367463884,Negative
+SOX2,MITF,Pysenic Selected,negative,0.2387467318133707,
+PAX6,SP8,Pysenic Selected,negative,0.23856626488514,
+MEIS1,SEMA3F,Pysenic Selected,negative,0.2334819634921305,
+CREB1,HES1,Pysenic Selected,positive,0.22354188494403,
+ZEB1,CDH2,Pysenic Selected,negative,0.1694009384830534,
+MEIS1,SIX3,Pysenic Selected,negative,0.1666828877732231,
+ZEB1,OTX2,Pysenic Selected,negative,0.1589915015665533,
+SP8,SOX2,Pysenic Selected,positive,0.1567775855306853,
+ZEB1,CCND1,Pysenic Selected,negative,0.1415823811788672,
+ZEB1,ROBO1,Pysenic Selected,negative,0.1401944021496593,
+CREB1,PAX6,Pysenic Selected,positive,0.1265517329223137,
+ZEB1,BCL2,Pysenic Selected,negative,0.1198367270207221,
+SOX2,POU2F1,Pysenic Selected,negative,0.1039739793002669,
+CREB1,PAX2,Pysenic Selected,positive,0.0709483111086153,
+SOX2,SEMA3F,Pysenic Selected,negative,0.0513786151685941,
+SP8,WNT3A,Pysenic Selected,positive,1.3269311505299234e-7,
+CREB1,MITF,Ground Truth,,,Positive
+CRX,NRL,Ground Truth,,,Positive
+CRX,OTX2,Ground Truth,,,Positive
+foxd3,MITF,Ground Truth,,,Negative
+foxn4,ptf1a,Ground Truth,,,Positive
+HES1,OTX2,Ground Truth,,,Negative
+LHX2,rax,Ground Truth,,,Positive
+LHX2,vsx2,Ground Truth,,,Positive
+MEIS1,PAX6,Ground Truth,,,Positive
+meis2,PAX6,Ground Truth,,,Positive
+MYB,PAX6,Ground Truth,,,Positive
+NEUROG2,atoh7,Ground Truth,,,Positive
+NRL,MEF2C,Ground Truth,,,Positive
+NRL,RORB,Ground Truth,,,Positive
+onecut1,thrb,Ground Truth,,,Positive
+OTX2,CRX,Ground Truth,,,Positive
+OTX2,NRL,Ground Truth,,,Positive
+OTX2,OTX2,Ground Truth,,,Positive
+OTX2,rax,Ground Truth,,,Positive
+OTX2,thrb,Ground Truth,,,Positive
+PAX2,PAX6,Ground Truth,,,Negative
+PAX6,atoh7,Ground Truth,,,Positive
+PAX6,CRX,Ground Truth,,,Negative
+PAX6,dmrta1,Ground Truth,,,Positive
+PAX6,MITF,Ground Truth,,,Positive
+PAX6,NEUROG2,Ground Truth,,,Positive
+PAX6,PAX2,Ground Truth,,,Negative
+PAX6,PAX6,Ground Truth,,,Positive
+PAX6,prox1,Ground Truth,,,Positive
+PAX6,SOX2,Ground Truth,,,Positive
+PAX6,sox4,Ground Truth,,,Positive
+PAX6,zeb2,Ground Truth,,,Positive
+POU2F1,PAX6,Ground Truth,,,Positive
+rax,OTX2,Ground Truth,,,Positive
+rax,rax,Ground Truth,,,Positive
+RORB,NRL,Ground Truth,,,Positive
+RORB,ptf1a,Ground Truth,,,Positive
+SIX3,PAX6,Ground Truth,,,Positive
+SOX2,OTX2,Ground Truth,,,Positive
+SOX2,PAX6,Ground Truth,,,Positive
+SOX2,rax,Ground Truth,,,Positive
+VAX1,PAX6,Ground Truth,,,Negative
+vsx2,MITF,Ground Truth,,,Negative
+ZEB1,MYB,Ground Truth,,,Negative
+zeb2,PAX6,Ground Truth,,,Positive
+zeb2,ptf1a,Ground Truth,,,Positive
+zeb2,zeb2,Ground Truth,,,Positive
+LHX2,GAS1,Ground Truth,,,Positive
+LHX2,ROBO1,Ground Truth,,,Negative
+MYB,BCL2,Ground Truth,,,Positive
+PAX6,asl1,Ground Truth,,,Positive
+PAX6,CDH2,Ground Truth,,,Positive
+PAX6,cdk4,Ground Truth,,,Positive
+PAX6,dkk1,Ground Truth,,,Positive
+PAX6,ins2,Ground Truth,,,Positive
+PAX6,LIX1,Ground Truth,,,Positive
+PAX6,mab21l1,Ground Truth,,,Positive
+PAX6,tgfb2,Ground Truth,,,Positive
+SOX2,asl1,Ground Truth,,,Positive
+SOX2,shh,Ground Truth,,,Positive
+SP8,CCND1,Ground Truth,,,Positive
+zeb2,bmp7.1,Ground Truth,,,Negative
+zeb2,SEMA3F,Ground Truth,,,Negative
+dkk1,lrp6,Ground Truth,,,Binding / inhibition
+dkk1,wnt/β-catenin signaling,Ground Truth,,,Negative
+WNT3A,fzd5,Ground Truth,,,Binding
+fzd5,wnt/β-catenin signaling,Ground Truth,,,Positive
+bmp7.1,dkk1,Ground Truth,,,Positive
+bmp signaling,PAX6,Ground Truth,,,Positive
+PAX6,fst,Ground Truth,,,Positive
+fst,tgfβ/activin signaling,Ground Truth,,,Negative
+tgfβ signaling,PAX6,Ground Truth,,,Negative
+tgfβ/activin signaling,wnt2b,Ground Truth,,,Positive
+tgfβ/activin signaling,MITF,Ground Truth,,,Positive
+SOX5,wnt/β-catenin signaling,Ground Truth,,,Negative
+wnt/β-catenin signaling,CCND1,Ground Truth,,,Positive
+wnt/β-catenin signaling,CCND2,Ground Truth,,,Positive

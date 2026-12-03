@@ -1,0 +1,111 @@
+source,target,Found in,Cell Oracle Selected Genes: type,Ground Truth: type
+myb,foxn4,Cell Oracle Selected Genes,positive,
+vax1,pax2,Cell Oracle Selected Genes,positive,
+sox5,robo1,Cell Oracle Selected Genes,positive,
+rax,pax2,Cell Oracle Selected Genes,positive,
+rorb,robo1,Cell Oracle Selected Genes,negative,
+rax,hes1,Cell Oracle Selected Genes,positive,
+zeb1,sema3f,Cell Oracle Selected Genes,positive,
+rorb,foxn4,Cell Oracle Selected Genes,positive,
+rorb,sox5,Cell Oracle Selected Genes,negative,
+rax,sema3f,Cell Oracle Selected Genes,negative,
+rorb,sp8,Cell Oracle Selected Genes,negative,
+meis1,pax6,Cell Oracle Selected Genes + Ground Truth,positive,Positive
+meis1,hes1,Cell Oracle Selected Genes,positive,
+pax6,gas1,Cell Oracle Selected Genes,positive,
+meis1,sp8,Cell Oracle Selected Genes,negative,
+mef2c,sema3f,Cell Oracle Selected Genes,positive,
+sox2,robo1,Cell Oracle Selected Genes,negative,
+vax1,bmp7.1,Cell Oracle Selected Genes,negative,
+sox5,pax6,Cell Oracle Selected Genes,negative,
+rorb,sema3f,Cell Oracle Selected Genes,positive,
+vax1,zeb1,Cell Oracle Selected Genes,positive,
+vax1,gas1,Cell Oracle Selected Genes,negative,
+rorb,zeb1,Cell Oracle Selected Genes,positive,
+rorb,fst,Cell Oracle Selected Genes,positive,
+meis1,sema3f,Cell Oracle Selected Genes,positive,
+rorb,otx2,Cell Oracle Selected Genes,negative,
+vax1,sema3f,Cell Oracle Selected Genes,negative,
+six3,sox5,Cell Oracle Selected Genes,negative,
+sox4,robo1,Cell Oracle Selected Genes,negative,
+creb1,mitf,Ground Truth,,Positive
+crx,nrl,Ground Truth,,Positive
+crx,otx2,Ground Truth,,Positive
+foxd3,mitf,Ground Truth,,Negative
+foxn4,ptf1a,Ground Truth,,Positive
+hes1,otx2,Ground Truth,,Negative
+lhx2,pax6,Ground Truth,,Positive
+lhx2,rax,Ground Truth,,Positive
+lhx2,vsx2,Ground Truth,,Positive
+meis2,pax6,Ground Truth,,Positive
+myb,pax6,Ground Truth,,Positive
+neurog2,atoh7,Ground Truth,,Positive
+nrl,mef2c,Ground Truth,,Positive
+nrl,rorb,Ground Truth,,Positive
+onecut1,thrb,Ground Truth,,Positive
+otx2,crx,Ground Truth,,Positive
+otx2,nrl,Ground Truth,,Positive
+otx2,otx2,Ground Truth,,Positive
+otx2,rax,Ground Truth,,Positive
+otx2,thrb,Ground Truth,,Positive
+pax2,pax6,Ground Truth,,Negative
+pax6,atoh7,Ground Truth,,Positive
+pax6,crx,Ground Truth,,Negative
+pax6,dmrta1,Ground Truth,,Positive
+pax6,emx2,Ground Truth,,Negative
+pax6,mitf,Ground Truth,,Positive
+pax6,neurog2,Ground Truth,,Positive
+pax6,pax2,Ground Truth,,Negative
+pax6,pax6,Ground Truth,,Positive
+pax6,prox1,Ground Truth,,Positive
+pax6,six3,Ground Truth,,Positive
+pax6,sox2,Ground Truth,,Positive
+pax6,sox4,Ground Truth,,Positive
+pax6,zeb2,Ground Truth,,Positive
+pou2f1,pax6,Ground Truth,,Positive
+rax,otx2,Ground Truth,,Positive
+rax,rax,Ground Truth,,Positive
+rorb,nrl,Ground Truth,,Positive
+rorb,ptf1a,Ground Truth,,Positive
+six3,pax6,Ground Truth,,Positive
+sox2,otx2,Ground Truth,,Positive
+sox2,pax6,Ground Truth,,Positive
+sox2,rax,Ground Truth,,Positive
+vax1,pax6,Ground Truth,,Negative
+vsx2,mitf,Ground Truth,,Negative
+zeb1,myb,Ground Truth,,Negative
+zeb2,pax6,Ground Truth,,Positive
+zeb2,ptf1a,Ground Truth,,Positive
+zeb2,zeb2,Ground Truth,,Positive
+lhx2,gas1,Ground Truth,,Positive
+lhx2,robo1,Ground Truth,,Negative
+myb,bcl2,Ground Truth,,Positive
+pax6,asl1,Ground Truth,,Positive
+pax6,ccnd1,Ground Truth,,Negative
+pax6,cdh2,Ground Truth,,Positive
+pax6,cdk4,Ground Truth,,Positive
+pax6,dkk1,Ground Truth,,Positive
+pax6,ins2,Ground Truth,,Positive
+pax6,lix1,Ground Truth,,Positive
+pax6,mab21l1,Ground Truth,,Positive
+pax6,tgfb2,Ground Truth,,Positive
+sox2,asl1,Ground Truth,,Positive
+sox2,shh,Ground Truth,,Positive
+sp8,ccnd1,Ground Truth,,Positive
+zeb1,pak3,Ground Truth,,Negative
+zeb2,bmp7.1,Ground Truth,,Negative
+zeb2,sema3f,Ground Truth,,Negative
+dkk1,lrp6,Ground Truth,,Binding / inhibition
+dkk1,wnt/β-catenin signaling,Ground Truth,,Negative
+wnt3a,fzd5,Ground Truth,,Binding
+fzd5,wnt/β-catenin signaling,Ground Truth,,Positive
+bmp7.1,dkk1,Ground Truth,,Positive
+bmp signaling,pax6,Ground Truth,,Positive
+pax6,fst,Ground Truth,,Positive
+fst,tgfβ/activin signaling,Ground Truth,,Negative
+tgfβ signaling,pax6,Ground Truth,,Negative
+tgfβ/activin signaling,wnt2b,Ground Truth,,Positive
+tgfβ/activin signaling,mitf,Ground Truth,,Positive
+sox5,wnt/β-catenin signaling,Ground Truth,,Negative
+wnt/β-catenin signaling,ccnd1,Ground Truth,,Positive
+wnt/β-catenin signaling,ccnd2,Ground Truth,,Positive
