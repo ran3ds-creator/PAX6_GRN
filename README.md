@@ -3,7 +3,7 @@
 ![BobaT Selected](Network_Images/13.%20WT_unfiltered_selected_bobat.png)
 
 
-# PAX6 Gene Regulatory Network Analysis
+# PAX6 Gene Regulatory Network Cluster 6 an 9 (Retina cells) Analysis
 
 This repository contains notebooks and results for genes associated with
 clusters 6 and 9 in Xenopus tropicalis. The analysis focuses on Stage 18
